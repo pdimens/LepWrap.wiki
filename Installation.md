@@ -6,5 +6,11 @@
 3. An R installation. Once the workflow is complete, I will begin polishing it to include software targets for a conda environment, but until then you will need to take care of this yourself. The R package `dplyr` will be installed if it's not found.
 
 ## "Installing"
-Because it's a Snakemake workflow, there is no "true" installation of LepMak3r, which can be be considered good or bad depending on one's preferences. To get LepMak3r, simply clone the git repository and begin using it as the working directory for your project. That's it! LepMak3r comes with all the necessary scripts in the `scripts` folder, along with all the LepMap3 modules in the `LM3` folder, and the Snakefile is configured to work out of the box (rather, out of that folder).
+Because it's a Snakemake workflow, there is no "true" installation of LepMak3r, which can be be considered good or bad depending on one's preferences. To get LepMak3r, simply clone the git repository and begin using it as the working directory for your project. That's it! 
+```bash
+git clone https://github.com/pdimens/LepMak3r.git
+```
+Alternatively, you can manually download and unzip [the release](https://github.com/pdimens/LepMak3r/archive/master.zip).
+
+LepMak3r comes with all the necessary scripts in the `scripts` folder, along with all the LepMap3 modules in the `LM3` folder, and the Snakefile is configured to work out of the box (rather, out of that folder).
 
