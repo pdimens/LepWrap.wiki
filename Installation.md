@@ -9,6 +9,7 @@
 Because it's a Snakemake workflow, there is no "true" installation of LepMak3r, which can be be considered good or bad depending on one's preferences. To get LepMak3r, simply clone the git repository and begin using it as the working directory for your project. That's it! 
 ```bash
 git clone https://github.com/pdimens/LepMak3r.git
+cd LepMak3r
 ```
 Alternatively, you can manually download and unzip [the release](https://github.com/pdimens/LepMak3r/archive/master.zip).
 
