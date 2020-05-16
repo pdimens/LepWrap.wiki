@@ -20,3 +20,8 @@ Create maps over a range of LOD score values that you have specified in the `con
 
 4. `mapsummary`
 A summary file maps.summary.txt will be created combining the summaries of all the maps generating into a single file text file for easy assessment.
+
+5. `joinsingles`
+You are prompted in the console for the map you would like to use for the remainder of the pipeline. The parameters for this are currently hard-coded into the rule (`lodLimit=10`,`lodDifference=2`, and `iterate=1`) and can be changed in `generate_map.smk`.This map will be ran through `joinSingles2ALL` with those parameters and output as `map.master` in the project directory. A log of your choice will be in `maps.splitchrom/chosen.map`.
+
+6. `ordermarkers`
