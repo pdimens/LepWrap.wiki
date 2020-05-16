@@ -16,6 +16,6 @@ vcf: "YFT70_maxmiss80.recode.vcf"
 # the pedigree file associated with your data
 pedigree: "pedigree.txt"
 ```
-There's a lot of text, and most of it is annotations (`#` denote comments in yaml). Since everything happens out of the working directory, you need only to specify a relative path to the files. Personally, I keep these two files in the working directory, so as to minimize the possibility of typos in path names, but to each their own 
+There's a lot of text, and most of it is annotations (`#` denote comments in yaml). Since everything happens out of the working directory, you need only to specify a relative path to the files. Personally, I keep these two files in the working directory, so as to minimize the possibility of typos in path names, but to each their own.
 
 The remainder of the file reads similarly, so it shouldn't be too difficult to figure out what is what.
