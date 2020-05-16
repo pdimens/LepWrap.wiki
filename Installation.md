@@ -13,5 +13,5 @@ cd LepMak3r
 ```
 Alternatively, you can manually download and unzip [the release](https://github.com/pdimens/LepMak3r/archive/master.zip).
 
-LepMak3r comes with all the necessary scripts in the `scripts` folder, along with all the LepMap3 modules in the `LM3` folder, and the Snakefile is configured to work out of the box (rather, out of that folder).
+LepMak3r comes with all the necessary scripts in the `scripts` folder, along with all the Lep-Map3 modules in the `LM3` folder, a Snakefile with the target `rule all`, a `rules` folder, and all of it is configured to work out of the box (rather, out of that folder)!
 
