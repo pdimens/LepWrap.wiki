@@ -35,4 +35,5 @@ Using the likelihoods isolated from `order_summary`, creates a file `best.likeli
 
 ### 9. trim_edge_clusters
 Uses `LepMak3rQA.r` to trim the best ordered maps. The script will install Dplyr locally if it's not found on the system, and by default will examine the first *X*% and last *X*% of markers along a linkage group and remove marker clusters that are greater than *N*cM away from the next markers (both *X* and *N* need to be configured in the `config.yaml`, but 15 and 10 are reasonable values). It's a mechanism to identify and remove clusters of ambiguously ordered markers. Trimmed linkage maps will be created, along with `trim.summary` identifying all the markers that were removed via filtering. Along with a filtered map for each linkage group, the trimming script will generate a file containing the names of the markers removed and a pdf with a visualization of the mapping and which markers were removed. Here is an example of one of those plots:
-![trimming plot example](misc/trim_example.png)
+![trimming plot example](https://github.com/pdimens/LepMak3r/blob/master/misc/trim_example.png)
+These are fairly simple plots, but they feature the name of the linkage group and iteration on the Y-axis (ordered.linkage.iteration), and the markers that were removed from the male and female maps appearing as red crossed out circles. 
