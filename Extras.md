@@ -1,7 +1,7 @@
-# lepmap2allmaps
+##  lepmap2allmaps
 This is a python script included in the repository but not used by LepMak3r. The script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepMak3r does not run ALLMAPS, so please explore the documentation for ALLMAPS found [here](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
 
-# lepmap2anchor
+## lepmap2anchor
 **CURRENTLY UNDER CONSTRUCTION**
 
 There is another bundled script called `lepmap2anchor` that, as the name implies, uses the outputs of LepMak3r and performs file conversions into Lep-Anchor formats. The underlying heavy-lifting is done using the guide provided by Pasi Rastas on the Lep-Anchor wiki page, and it's packed together into a single callable script that should hopefully automate the process for you. If you're working out of a directory in which you ran LepMak3r, then things should work out of the box without issue so long as you have Lep-Anchor installed in your /bin/ directory. Since LepMak3r is exclusively for Lep-Map3, I do not provide auto-installation for Lep-Anchor. If it is installed in a place other than /bin/, then you will need to edit the commands on line 27, line 32 and line 34 to reflect the locations of the modules.
