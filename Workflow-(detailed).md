@@ -22,7 +22,7 @@ Create maps over a range of LOD score values that you have specified in the `con
 A summary file maps.summary.txt will be created combining the summaries of all the maps generating into a single file text file for easy assessment.
 
 ### 5. join_singles
-You are prompted in the console for the map you would like to use for the remainder of the pipeline. The parameters for this can be modified in the `config.yaml` (lodLimit=10`,`lodDifference=2`). This map will be ran through `joinSingles2ALL` with those parameters and output as `map.master` in the project directory. A log of your choice will be in `maps.splitchrom/chosen.map`.
+You are prompted in the console for the map you would like to use for the remainder of the pipeline. The parameters for this can be modified in the `config.yaml` (`lodLimit=10`,`lodDifference=2`). This map will be ran through `joinSingles2ALL` with those parameters and output as `map.master` in the project directory. A log of your choice will be in `maps.splitchrom/chosen.map`.
 
 ### 6. order_markers
 Order your markers into positions among your linkage groups based on the map you chose. You will need to specify the the number of linkage groups and number of iterations in the `config.yaml`. I would recommend 100 iterations or more, as my own work sometimes revealed that the 100th iteration had the best likelihood. Ordering 25,000 markers across 24 linkage groups 100x on 24 processors should take between 1 and 2 days. That's an oddly specific example, but that's the data it was tested on. 
