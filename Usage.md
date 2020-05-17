@@ -82,5 +82,6 @@ ordermarkers
 │   │   ├── ordered.1.3...
 ├── likelihoods.summary
 ├── recombination.summary
+├── trim.summary
 ```
 And `reordermarkers` will look the same, minus the trimming parts.
