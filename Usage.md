@@ -12,8 +12,8 @@ snakemake --cores 16
 ```
 Of course in this case `16` is just an example and you will need to provide the number of cores you would like it to use. Snakemake will then generate its job graph and perform the tasks as necessary to produce the distance files, all scaled to the number of cores you've allowed it to use. In the event a job gets interrupted, running Snakemake again will pick up at the rule it left off, so there shouldn't be a need to restart things from scratch.
 
-### The "Before" and "After"
-So you understand what to expect during a run, here is what the working directory should look like before you start:
+### The _Before_ and _After_
+So you understand what to expect during a run, here is what the working directory should look like before you start. Notice that you will need to provide the filtered vcf and pedigree files. You can name them whatever you want, as long as you use their correct names in the `config.yaml`.
 ```
 Folder_name
 ├── config.yaml
