@@ -24,3 +24,29 @@ Folder_name
 ├── rules    # directory of the rule files
 ├── scripts  # directory of the Bash, R, and extra conversion scripts
 ```
+
+and when LepMak3r finishes, your directory structure will look like this (files omitted for clarity-- only showing folders):
+```
+Folder_name
+├── distances
+├── distances_sexaverage
+│   └── logs
+├── intervals
+│   └── logs
+├── LM3
+├── maps.splitchrom
+├── ordermarkers
+│   ├── best.trim
+│   ├── iterations
+│   └── logs
+│       ├── recombination
+│       ├── runs
+│       └── trimming
+├── reordermarkers
+│   ├── iterations
+│   └── logs
+│       ├── recombination
+│       └── runs
+├── rules
+├── scripts
+```
