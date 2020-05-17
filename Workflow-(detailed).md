@@ -19,7 +19,7 @@ Filters the data from `parentcall` with data tolerance value. You are prompted f
 Create maps over a range of LOD score values that you have specified in the `config.yaml` file. By default, it's set to `distortionLod=1`. Maps will be output into the `maps.splitchrom` folder. 
 
 ### 4. map_summary
-A summary file maps.summary.txt will be created combining the summaries of all the maps generating into a single file text file for easy assessment.
+A summary file `maps.summary.txt` will be created combining the summaries of all the maps into a single file text file for easy assessment.
 
 ### 5. join_singles
 You are prompted in the console for the map you would like to use for the remainder of the pipeline. The parameters for this can be modified in the `config.yaml` (`lodLimit=10`,`lodDifference=2`). This map will be ran through `joinSingles2ALL` with those parameters and output as `map.master` in the project directory. A log of your choice will be in `maps.splitchrom/chosen.map`.
