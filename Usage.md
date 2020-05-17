@@ -12,3 +12,15 @@ snakemake --cores 16
 ```
 Of course in this case `16` is just an example and you will need to provide the number of cores you would like it to use. Snakemake will then generate its job graph and perform the tasks as necessary to produce the distance files, all scaled to the number of cores you've allowed it to use. In the event a job gets interrupted, running Snakemake again will pick up at the rule it left off, so there shouldn't be a need to restart things from scratch.
 
+### The "Before" and "After"
+So you understand what to expect during a run, here is what the working directory should look like before you start:
+```
+Folder_name
+├── config.yaml
+├── filtered_data.vcf
+├── pedigree_file.txt
+├── Snakefile
+├── LM3      # directory of the Lep-Map3 modules
+├── rules    # directory of the rule files
+├── scripts  # directory of the Bash, R, and extra conversion scripts
+```
