@@ -25,7 +25,9 @@ Folder_name
 ├── scripts  # directory of the Bash, R, and extra conversion scripts
 ```
 
-and when LepMak3r finishes, your directory structure will look like this (files omitted for clarity-- only showing folders):
+and when LepMak3r finishes, your directory structure will look like this:
+
+(files omitted for clarity, only showing folders):
 ```
 Folder_name
 ├── distances
@@ -50,3 +52,35 @@ Folder_name
 ├── rules
 ├── scripts
 ```
+
+The folder structure for `ordermarkers` and `reordermarkers` are similar, except that `reordermarkers` does not have a trimming step, and therefore doesn't include any trimming folders. For ordermarkers, the folder will look like this:
+```
+ordermarkers
+├── best.likelihoods
+├── best.trim
+│   ├── ordered.1.trimmed
+│   ├── ordered.2.trimmed
+│   ├── ordered.3...
+├── iterations
+│   ├── ordered.1.1
+│   ├── ordered.1.2
+│   ├── ordered.1...
+├── logs
+│   ├── recombination
+│   │   ├── ordered.1.1.recombination
+│   │   ├── ordered.1.2.recombination
+│   │   ├── ordered.1.3...
+│   ├── runs
+│   │   ├── ordered.1.1.log
+│   │   ├── ordered.1.2.log
+│   │   ├── ordered.1.3...
+│   ├── trimming
+│   │   ├── ordered.1.1.removed
+│   │   ├── ordered.1.1.trim.pdf
+│   │   ├── ordered.1.2.removed
+│   │   ├── ordered.1.2.trim.pdf
+│   │   ├── ordered.1.3...
+├── likelihoods.summary
+├── recombination.summary
+```
+And `reordermarkers` will look the same, minus the trimming parts.
