@@ -7,3 +7,4 @@
 ### Workflow
 - [General](https://github.com/pdimens/LepMak3r/wiki/Workflow-(general))
 - [Detailed](https://github.com/pdimens/LepMak3r/wiki/Workflow-(detailed))
+- [What to expect](https://github.com/pdimens/LepMak3r/wiki/What-to-expect)
