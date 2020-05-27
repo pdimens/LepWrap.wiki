@@ -1,1 +1,1 @@
-![logo](https://github.com/pdimens/LepMak3r/blob/master/misc/logo.png?raw=true)
+![logo](https://github.com/pdimens/LepMak3r/blob/master/.misc/logo.png?raw=true)
