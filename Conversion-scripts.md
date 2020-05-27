@@ -28,35 +28,34 @@ And the resulting files will be created in a folder named LepAnchor that will lo
 ```
 LepAnchor
 ├── bedfiles
-│   └── map.bed
+│   └── map.bed
 ├── cleanMap.input
-├── intervals
-│   ├── order.10.intervals.input
-│   ├── order.11.intervals.input
-│   ├── order.12.intervals.input
-│   ├── order.13.intervals.input
-│   ├── order.14.intervals.input
-│   ├── order.15.intervals.input
-│   ├── order.16.intervals.input
-│   ├── order.17.intervals.input
-│   ├── order.18.intervals.input
-│   ├── order.19.intervals.input
-│   ├── order.1.intervals.input
-│   ├── order.20.intervals.input
-│   ├── order.21.intervals.input
-│   ├── order.22.intervals.input
-│   ├── order.23.intervals.input
-│   ├── order.24.intervals.input
-│   ├── order.2.intervals.input
-│   ├── order.3.intervals.input
-│   ├── order.4.intervals.input
-│   ├── order.5.intervals.input
-│   ├── order.6.intervals.input
-│   ├── order.7.intervals.input
-│   ├── order.8.intervals.input
-│   └── order.9.intervals.input
 ├── LepAnchor_snps.txt
 ├── map.clean
+├── order.10.input
+├── order.11.input
+├── order.12.input
+├── order.13.input
+├── order.14.input
+├── order.15.input
+├── order.16.input
+├── order.17.input
+├── order.18.input
+├── order.19.input
+├── order.1.input
+├── order.20.input
+├── order.21.input
+├── order.22.input
+├── order.23.input
+├── order.24.input
+├── order.2.input
+├── order.3.input
+├── order.4.input
+├── order.5.input
+├── order.6.input
+├── order.7.input
+├── order.8.input
+├── order.9.input
 ├── oriented
 └── genome.fasta.sizes
 ```
