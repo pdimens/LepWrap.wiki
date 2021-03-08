@@ -1,4 +1,4 @@
-## If you are familiar with Snakemake
+## Just run the wrapper!
 The provided `Snakefile` and rules in `rules/` have everything required to run the pipeline. On your part, you will need to create a pedigree file and have your filtered VCF ready. To run the software, make sure you are in a `conda` environment with Snakemake installed, and it will be as simple as entering this command in the working directory:
 ```bash
 ./LepMak3r <number_of_cores>
