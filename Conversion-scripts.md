@@ -59,3 +59,17 @@ LepAnchor
 ├── oriented
 └── genome.fasta.sizes
 ```
+
+## popmap2pedigree
+If you have a simple single-family cross, you can use `/popmap2pedigree` to convert your Stacks- or dDocent-generated popmap file into a LepMap3-compliant pedigree file. Make sure your popmap is a **tab-separated** two-column text file with the first column of sample names and the second column of `parent` or `progeny` designations:
+```
+sample_1<tab>parent
+sample_2     parent
+f1_001     progeny
+f1_002     progeny
+f1_003     progeny
+etc...
+```
+So long as the parents are designated `parent`, it doesn't matter what progeny are designated as. Go wild 😃
+
+(... but like, not too wild)
