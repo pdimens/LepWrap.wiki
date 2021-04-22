@@ -10,10 +10,10 @@ The general workflow of LepMak3r is:
 However, with Snakemake involved, there are a lot more rules that each do specific things. So, let's dive in to each rule and what it does:
 
 ### 1. parent_call
-Merges your pedigree file with your filtered VCF file to create a `data_call.gz` file.
+Merges your pedigree file with your filtered VCF file to create a `data.call.gz` file.
 
 ### 2. filtering
-Filters the data from `parentcall` with some kind of data tolerance value. This value is set in the `config.yaml`, and if you set it to `0`, it will skip this step, instead creating `data_f.call.gz` as a relative soft link to `data.call.gz`.
+Filters the data from `ParentCall2` with some kind of data tolerance value. This value is set in the `config.yaml`, and if you set it to `0`, it will skip this step, instead creating `data_f.call.gz` as a relative soft link to `data.call.gz`.
 
 ### 3. separate_chromosomes
 Create maps over a range of LOD score values that you have specified in the `config.yaml` file. By default, it's set to `distortionLod=1`. Maps will be output into the `maps.splitchrom` folder. 
