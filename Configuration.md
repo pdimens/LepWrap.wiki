@@ -1,7 +1,7 @@
 In Snakemake, the most rational way to augment rules/runs is through a config file. This prevents hard-coding rules, and making direct changes to them that may break something. That would be a problem because with Snakemake, breaking something breaks _everything_.
 
 ## The `config.yaml` 📝 
-LepMak3r provides an aggressively annotated `config.yaml` for you to replace parameters in as necessary. There are currently 13 parameters to specify, with an explanation for each. Only change the parameter value, **do not change the parameter name**. The `Snakefile` handles reading all these parameters in accordingly.
+LepMak3r provides an aggressively annotated `config.yaml` for you to replace parameters in as necessary. There are just a small handful of parameters to specify, with an explanation for each. Only change the parameter value, **do not change the parameter name**. The `Snakefile` handles reading all these parameters in accordingly.
 Let's look at the first few lines of the file as an example:
 ```yaml
 # Configuration file for LepMak3r
