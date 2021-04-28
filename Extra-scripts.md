@@ -12,13 +12,6 @@ This is a loop that takes a given map from the `maps.splitchrom` folder and iter
 The same as `map_summary.sh` used by LepMak3r to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`.
 
 ## Conversion Scripts
-
-### lepmap2anchor
-This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`. Note: LepMak3r does not run [Lep-Anchor](https://sourceforge.net/p/lep-anchor/wiki/Home/).
-
-###  lepmap2allmaps
-This python3 script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepMak3r does not run [ALLMAPS](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
-
 ## popmap2pedigree
 If you have a simple single-family cross, you can use `popmap2pedigree` to convert your [Stacks](https://catchenlab.life.illinois.edu/stacks/) or [dDocent](https://www.ddocent.com) generated popmap file into a LepMap3-compliant pedigree file. Make sure your popmap is a **tab-separated** two-column text file with the first column of sample names and the second column of `parent` or `progeny` designations:
 ```
@@ -32,3 +25,9 @@ etc...
 So long as the parents are designated `parent`, it doesn't matter what progeny are designated as. Go wild 😃
 
 (... but like, not too wild)
+
+### lepmap2anchor
+This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`. Note: LepMak3r does not run [Lep-Anchor](https://sourceforge.net/p/lep-anchor/wiki/Home/).
+
+###  lepmap2allmaps
+This python3 script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepMak3r does not run [ALLMAPS](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
