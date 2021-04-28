@@ -12,7 +12,7 @@ This is a loop that takes a given map from the `maps.splitchrom` folder and iter
 The same as `map_summary.sh` used by LepMak3r to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`.
 
 ## Conversion Scripts
-## popmap2pedigree
+### popmap2pedigree
 If you have a simple single-family cross, you can use `popmap2pedigree` to convert your [Stacks](https://catchenlab.life.illinois.edu/stacks/) or [dDocent](https://www.ddocent.com) generated popmap file into a LepMap3-compliant pedigree file. Make sure your popmap is a **tab-separated** two-column text file with the first column of sample names and the second column of `parent` or `progeny` designations:
 ```
 sample_1<tab>parent
