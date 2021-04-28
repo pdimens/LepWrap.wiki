@@ -1,5 +1,7 @@
 The scripts listed below can be found in the `scripts/` directory and you may find them to be useful. None of these scripts are used by `LepMak3r`. 
 
+## Miscellaneous
+
 ### extract_markers.sh
 This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. 
 
