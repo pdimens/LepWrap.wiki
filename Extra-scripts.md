@@ -6,10 +6,10 @@ The scripts listed below can be found in the `scripts/` directory and you may fi
 This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. The only argument is specifying the data file.  
 
 ### refine_map.sh
-This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. 
+This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. Calls `map_summary_refine.sh` at the end to generate a summary table.
 
 ### map_summary_refine.sh
-The same as `map_summary.sh` used by LepMak3r to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`.
+The same as `map_summary.sh` used by LepMak3r to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`. Used internally in `refine_map.sh`.
 
 ## Conversion Scripts
 ### popmap2pedigree
