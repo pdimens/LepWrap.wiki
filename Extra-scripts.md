@@ -1,12 +1,20 @@
-The scripts listed below can be found in the `scripts/` directory and can be quite useful depending on what you're doing. None of these scripts are used by `LepMak3r`. 
+The scripts listed below can be found in the `scripts/` directory and you may find them to be useful. None of these scripts are used by `LepMak3r`. 
 
-## extract_markers.sh
+### extract_markers.sh
 This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. 
 
-## lepmap2anchor
+### refine_map.sh
+This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. 
+
+### map_summary_refine.sh
+The same as `map_summary.sh` used by LepMak3r to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`.
+
+## Conversion Scripts
+
+### lepmap2anchor
 This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`. Note: LepMak3r does not run [Lep-Anchor](https://sourceforge.net/p/lep-anchor/wiki/Home/).
 
-##  lepmap2allmaps
+###  lepmap2allmaps
 This python3 script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepMak3r does not run [ALLMAPS](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
 
 ## popmap2pedigree
