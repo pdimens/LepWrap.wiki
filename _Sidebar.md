@@ -9,4 +9,4 @@
 - [Detailed](https://github.com/pdimens/LepMak3r/wiki/Workflow-(detailed))
 - [What to expect](https://github.com/pdimens/LepMak3r/wiki/What-to-expect)
 ### Other
-- [Extra scripts](https://github.com/pdimens/LepMak3r/wiki/Conversion-scripts)
+- [Extra scripts](https://github.com/pdimens/LepMak3r/wiki/Extra-scripts)
