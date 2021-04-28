@@ -3,7 +3,7 @@ The scripts listed below can be found in the `scripts/` directory and you may fi
 ## Miscellaneous
 
 ### extract_markers.sh
-This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. 
+This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. The only argument is specifying the data file.  
 
 ### refine_map.sh
 This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. 
