@@ -12,7 +12,7 @@ Folder_name
 ```
 
 ## What you will have after
-When LepMak3r finishes, your directory structure will look like this:
+When LepWrap finishes, your directory structure will look like this:
 
 (files omitted for clarity, only showing folders):
 ```
