@@ -1,4 +1,4 @@
-Start to finish, a lot happens through the LepMak3r pipeline. Before you can begin, you will need to have 2 things on hand:
+Start to finish, a lot happens through the LepWrap pipeline. Before you can begin, you will need to have 2 things on hand:
 ## 1. A VCF file of your data
 This variant call format file must be filtered to some degree. At minimum (and as a rule of thumb), remove missing data below a certain threshold and keep only biallelic snps, removing indels and multi-nucleotide polymorphisms.
 
