@@ -1,4 +1,4 @@
-The scripts listed below can be found in the `scripts/` directory and you may find them to be useful. None of these scripts are used by `LepMak3r`. 
+The scripts listed below can be found in the `scripts/` directory and you may find them to be useful. None of these scripts are used by `LepWrap`. 
 
 ## Miscellaneous
 
@@ -9,7 +9,7 @@ This simple script extracts contig and position information from the `data_f.cal
 This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. Calls `map_summary_refine.sh` at the end to generate a summary table.
 
 ### map_summary_refine.sh
-The same as `map_summary.sh` used by LepMak3r to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`. Used internally in `refine_map.sh`.
+The same as `map_summary.sh` used by LepWrap to make `maps.summary.txt` for visual inspection, except it acts on the refined maps you would make using `refine_map.sh`. Used internally in `refine_map.sh`.
 
 ## Conversion Scripts
 ### popmap2pedigree
@@ -27,7 +27,7 @@ So long as the parents are designated `parent`, it doesn't matter what progeny a
 (... but like, not too wild)
 
 ### lepmap2anchor
-This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`. Note: LepMak3r does not run [Lep-Anchor](https://sourceforge.net/p/lep-anchor/wiki/Home/).
+This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`. Note: LepWrap does not run [Lep-Anchor](https://sourceforge.net/p/lep-anchor/wiki/Home/).
 
 ###  lepmap2allmaps
-This python3 script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepMak3r does not run [ALLMAPS](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
+This python3 script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepWrap does not run [ALLMAPS](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
