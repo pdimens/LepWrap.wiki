@@ -8,7 +8,7 @@ Folder_name
 ├── Snakefile
 ├── LM3      # directory of the Lep-Map3 modules
 ├── rules    # directory of the rule files
-├── scripts  # directory of the Bash, R, and extra conversion scripts
+├── scripts  # directory of misc helpful scripts
 ```
 
 ## What you will have after
