@@ -14,7 +14,7 @@ Folder_name
 ## What you will have after
 When LepWrap finishes, your directory structure will look like this:
 
-(files omitted for clarity, only showing folders):
+(Most files omitted for clarity):
 ```
 Folder_name
 ├── 1_ParentCall
