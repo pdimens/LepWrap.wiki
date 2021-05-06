@@ -17,32 +17,36 @@ When LepWrap finishes, your directory structure will look like this:
 (files omitted for clarity, only showing folders):
 ```
 Folder_name
-├── distances
-├── distances_sexaverage
-│   └── logs
-├── intervals
-│   └── logs
-├── LM3
-├── maps.splitchrom
-├── ordermarkers
+├── 1_ParentCall
+│   └── data.call.gz
+├── 2_Filtering
+│   └── data_f.call.gz
+├── 3_SeparateChromosomes
+├── 4_OrderMarkers
 │   ├── best.trim
 │   ├── iterations
 │   └── logs
 │       ├── recombination
 │       ├── runs
 │       └── trimming
-├── reordermarkers
+├── 5_OrderMarkers
 │   ├── iterations
 │   └── logs
 │       ├── recombination
 │       └── runs
+├── 6_Distances
+├── 6_DistancesSexAverage
+│   └── logs
+├── 6_Intervals
+│   └── logs
+├── LM3
 ├── rules
 ├── scripts
 ```
 
-The folder structure for `ordermarkers` and `reordermarkers` are similar, except that `reordermarkers` does not have a trimming step, and therefore doesn't include any trimming folders. For ordermarkers, the folder will look like this:
+The folder structure for `4_OrderMarkers` and `5_OrderMarkers` are similar, except that `5_OrderMarkers` does not have a trimming step, and therefore doesn't include any trimming folders. For 5_OrderMarkers, the folder will look like this:
 ```
-ordermarkers
+5_OrderMarkers
 ├── best.likelihoods
 ├── best.trim
 │   ├── ordered.1.trimmed
@@ -71,4 +75,4 @@ ordermarkers
 ├── recombination.summary
 ├── trim.summary
 ```
-And `reordermarkers` will look the same, minus the trimming parts.
+And `5_OrderMarkers` will look the same, minus the trimming parts.
