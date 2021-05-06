@@ -26,51 +26,19 @@ Folder_name
 │   └── logs
 │       ├── recombination
 │       ├── runs
-│       └── trimming
-├── 5_OrderMarkers
+├── 5_Trim
+│   └── logs
+├── 6_OrderMarkers
 │   ├── iterations
 │   └── logs
 │       ├── recombination
 │       └── runs
-├── 6_Distances
-├── 6_DistancesSexAverage
+├── 7_Distances
+├── 7_DistancesSexAverage
 │   └── logs
-├── 6_Intervals
+├── 7_Intervals
 │   └── logs
 ├── LM3
 ├── rules
 ├── scripts
 ```
-
-The folder structure for `4_OrderMarkers` and `5_OrderMarkers` are similar, except that `5_OrderMarkers` does not have a trimming step, and therefore doesn't include any trimming folders. For 5_OrderMarkers, the folder will look like this:
-```
-5_OrderMarkers
-├── best.likelihoods
-├── best.trim
-│   ├── ordered.1.trimmed
-│   ├── ordered.2.trimmed
-│   ├── ordered.3...
-├── iterations
-│   ├── ordered.1.1
-│   ├── ordered.1.2
-│   ├── ordered.1...
-├── logs
-│   ├── recombination
-│   │   ├── ordered.1.1.recombination
-│   │   ├── ordered.1.2.recombination
-│   │   ├── ordered.1.3...
-│   ├── runs
-│   │   ├── ordered.1.1.log
-│   │   ├── ordered.1.2.log
-│   │   ├── ordered.1.3...
-│   ├── trimming
-│   │   ├── ordered.1.1.removed
-│   │   ├── ordered.1.1.trim.pdf
-│   │   ├── ordered.1.2.removed
-│   │   ├── ordered.1.2.trim.pdf
-│   │   ├── ordered.1.3...
-├── likelihoods.summary
-├── recombination.summary
-├── trim.summary
-```
-And `5_OrderMarkers` will look the same, minus the trimming parts.
