@@ -1,11 +1,14 @@
 The general workflow of LepWrap is:
-1. ParentCall2
-2. SeparateChromosomes2 
-3. JoinSingles2ALL
-4. OrderMarkers2
-5. Trim ends
-6. OrderMarkers2
-7. Calculate Distances/Intervals
+| Step | Module | Description | Directory |
+|:----|:----|:----|:----|
+|1| ParentCall2 | creates LepMap3 data file | `1_ParentCall`|
+|2| Filtering2  | filter LM3 data | `2_Filtering`|
+|3| SeparateChromosomes2 | clusters markers into linkage groups | `3_SeparateChromosomes` | 
+|4| JoinSingles2ALL | attempts to cluster single markers among defined linkage groups | project directory |
+|5| OrderMarkers2 | orders markers into linkage groups | `4_OrderMarkers` |
+|6| Trim ends | removes potential error and artifacts from edge clusters | `5_Trim`|
+|7| OrderMarkers2 | reorders trimmed markers | `6_OrderMarkers` |
+|8| Calculate Distances/Intervals | final maps and intervals | `7_Distances*` `7_Intervals` |
 
 However, with Snakemake involved, there are a lot more rules that each do specific things. So, let's dive in to each rule and what it does:
 
