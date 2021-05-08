@@ -3,7 +3,7 @@ The general workflow of LepWrap is:
 |:----|:----|:----|:----|
 |1| ParentCall2 | creates LepMap3 data file | `1_ParentCall`|
 |2| Filtering2  | filter LM3 data | `2_Filtering`|
-|3| SeparateChromosomes2 | clusters markers into LGs | `3_SeparateChromosomes` | 
+|3| SeparateChromosomes2 | clusters markers into possible LGs | `3_SeparateChromosomes` | 
 |4| JoinSingles2ALL | clusters remaining markers into defined linkage groups | project directory |
 |5| OrderMarkers2 | orders markers into linkage groups | `4_OrderMarkers` |
 |6| Trim ends | removes potential error and artifacts from edge clusters | `5_Trim`|
