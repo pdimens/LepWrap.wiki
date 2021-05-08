@@ -16,16 +16,16 @@ Merges your pedigree file with your filtered VCF file to create a `data.call.gz`
 Filters the data from `ParentCall2` with some kind of data tolerance value. This value is set in the `config.yaml`, and if you set it to `0`, it will skip this step, instead creating `data_f.call.gz` as a relative soft link to `data.call.gz`.
 
 ### 3. separate_chromosomes
-Create maps over a range of LOD score values that you have specified in the `config.yaml` file. By default, it's set to `distortionLod=1`. Maps will be output into the `maps.splitchrom` folder. 
+Create maps over a range of LOD score values that you have specified in the `config.yaml` file. By default, it's set to `distortionLod=1`. Maps will be output into the `3_SeparateChromosomes` folder. 
 
 ### 4. map_summary
-A summary file `maps.summary.txt` will be created combining the summaries of all the maps into a single file text file for easy assessment.
+A summary file `all.maps.summary` will be created combining the summaries of all the maps into a single file text file for easy assessment. The first column is the linkage group number, and the remaining columns correspond to the summary of markers per linkage group for each LOD limit that `SeparateChromosomes2` was performed with.
 
 #### 4.5 refine a map
 Depending on how your data looks at this point, you may consider cutting off the pipeline and refining a particular map before continuing. For example, if you expect 23 chromosomes/LG's but your map only has 22 and it seems like LG-1 and LG-2 have a lot more markers than the other groups, then you might want to try splitting out those over-clustered LG's. Use `/scripts/refine_map.sh` to iteratively test LOD scores to try splitting target LG's. You will have to play with the parameters a bit, such as setting a size limit to avoid accidentally creating too many LG's. If you perform this manual intervention, you will need to manually run `JoinSingles2All` (optional) or just copy your best map from that into the main directory as `map.master`.
 
 ### 5. join_singles
-You are prompted in the console for the map you would like to use for the remainder of the pipeline. The parameters for this rule can be modified in the `config.yaml` (`lodLimit=10`,`lodDifference=2`). This map will be ran through `joinSingles2ALL` with those parameters and output as `map.master` in the project directory. A log of your choice will be in `maps.splitchrom/chosen.map`.
+You are prompted in the console for the map you would like to use for the remainder of the pipeline. The parameters for this rule can be modified in the `config.yaml` (`lodLimit=10`,`lodDifference=2`). This map will be ran through `joinSingles2ALL` with those parameters and output as `map.master` in the project directory. A log of your choice will be in `3_SeparateChromosomes/chosen.map`.
 
 ### 6. order_markers
 Order your markers into positions among your linkage groups based on the map you chose. You will need to specify the the number of linkage groups and number of iterations in the `config.yaml`. I would recommend 100 iterations or more, as my own work sometimes revealed that the 100th iteration had the best likelihood. Ordering 25,000 markers across 24 linkage groups 100x on 24 processors should take between 1 and 2 days. That's an oddly specific example, but that's the data it was tested on. 
