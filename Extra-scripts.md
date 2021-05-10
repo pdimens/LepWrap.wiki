@@ -20,7 +20,7 @@ Similar to `refine_map.sh`, this will loop over a range of LOD limit values (and
 ## Conversion Scripts
 ### popmap2pedigree
 If you have a simple single-family cross, you can use `popmap2pedigree` to convert your [Stacks](https://catchenlab.life.illinois.edu/stacks/) or [dDocent](https://www.ddocent.com) generated popmap file into a LepMap3-compliant pedigree file. Make sure your popmap is a **tab-separated** two-column text file with the first column of sample names and the second column of `parent` or `progeny` designations:
-```
+```css
 sample_1<tab>parent
 sample_2     parent
 f1_001     progeny
