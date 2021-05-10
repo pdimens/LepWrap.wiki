@@ -5,8 +5,14 @@ The scripts listed below can be found in the `scripts/` directory and you may fi
 ### extract_markers.sh
 This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. The only argument is specifying the data file.  
 
+### purge_lg.sh
+This is a "hard filter" where you set a maximum number of allowed linkage groups and any markers assigned to a linkage group greater than that will be converted to a single (i.e. linkage group `0`). Useful right before the `JoinSingles2All` module.
+
 ### refine_map.sh
 This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. Calls `map_summary.sh` at the end to generate a summary table.
+
+### iterate_js2all.sh
+Similar to `refine_map.sh`, this will loop over a range of LOD limit values (and a fixed LOD difference threshold) to try assigning your singles (markers assigned to LG `0`) into the available linkage groups. I recommend using `purge_lg.sh` to hard-filter your mapfile before doing this. 
 
 ## Conversion Scripts
 ### popmap2pedigree
