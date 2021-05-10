@@ -9,10 +9,10 @@ This simple script extracts contig and position information from the `data_f.cal
 This is a "hard filter" where you set a maximum number of allowed linkage groups and any markers assigned to a linkage group greater than that will be converted to a single (i.e. linkage group `0`). Useful right before the `JoinSingles2All` module.
 
 ### refine_map.sh
-This is a loop that takes a given map from the `maps.splitchrom` folder and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. Calls `map_summary.sh` at the end to generate a summary table.
+This is a loop that takes a given map from Lep-Map3 `SeparateChromosomes2` and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. Calls `map_summary.r` at the end to generate a summary table.
 
 ### iterate_js2all.sh
-Similar to `refine_map.sh`, this will loop over a range of LOD limit values (and a fixed LOD difference threshold) to try assigning your singles (markers assigned to LG `0`) into the available linkage groups. I recommend using `purge_lg.sh` to hard-filter your mapfile before doing this. 
+Similar to `refine_map.sh`, this will loop over a range of LOD limit values (and a fixed LOD difference threshold) to try assigning your singles (markers assigned to LG `0`) into the available linkage groups with the `JoinSingles2All` Lep-Map3 module. I recommend using `purge_lg.sh` to hard-filter your mapfile before doing this. 
 
 ## Conversion Scripts
 ### popmap2pedigree
