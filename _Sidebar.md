@@ -5,12 +5,12 @@
 - [Configuration](https://github.com/pdimens/LepWrap/wiki/Configuration)
 - [Usage](https://github.com/pdimens/LepWrap/wiki/Usage)
 ### LepMap3 Workflow
-- [Overview](https://github.com/pdimens/LepWrap/wiki/Workflow-(general))
-- [Details](https://github.com/pdimens/LepWrap/wiki/Workflow-(detailed))
+- [Overview](https://github.com/pdimens/LepWrap/wiki/LepMap3-Overview)
+- [Details](https://github.com/pdimens/LepWrap/wiki/LepMap3-Details)
 - [What to expect](https://github.com/pdimens/LepWrap/wiki/What-to-expect)
 ### LepAnchor Workflow
-- [Overview](https://github.com/pdimens/LepWrap/wiki/Workflow-(general))
-- [Details](https://github.com/pdimens/LepWrap/wiki/Workflow-(detailed))
+- [Overview](https://github.com/pdimens/LepWrap/wiki/LepAnchor-Overview)
+- [Details](https://github.com/pdimens/LepWrap/wiki/LepAnchor-Details)
 - [What to expect](https://github.com/pdimens/LepWrap/wiki/What-to-expect)
 ### Other
 - [Extra scripts](https://github.com/pdimens/LepWrap/wiki/Extra-scripts)
