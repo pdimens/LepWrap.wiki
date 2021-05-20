@@ -9,7 +9,7 @@ Because it's a Snakemake workflow, there is no "true" installation of LepWrap, w
 git clone https://github.com/pdimens/LepWrap.git
 cd LepWrap
 ```
-Alternatively, you can manually download and unzip [the release](https://github.com/pdimens/LepWrap/archive/master.zip).
+Alternatively, you can manually download and unzip [the release](https://github.com/pdimens/LepWrap/archive/main.zip).
 
 Then, you will need to create the pre-configured conda environment provided with the LepWrap repository: 
 ```bash
