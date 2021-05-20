@@ -6,5 +6,5 @@ Snakemake lets you output directed acyclic graphs of the workflow, so here is th
 Footnote:
 You can generate one yourself with the command
 ```bash
-snakemake --snakefile rules/Snakefile --rulegraph | dot -Tpng > rulegraph.png
+snakemake --snakefile rules/LepMap3.smk --directory . --rulegraph | dot -Tpng > rulegraph.png
 ```
