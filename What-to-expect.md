@@ -5,7 +5,7 @@ Folder_name
 ├── config.yaml
 ├── filtered_data.vcf
 ├── pedigree_file.txt
-├── Snakefile
+├── LepWrap
 ├── LM3      # directory of the Lep-Map3 modules
 ├── rules    # directory of the rule files
 ├── scripts  # directory of misc helpful scripts
@@ -16,29 +16,27 @@ When LepWrap finishes, your directory structure will look like this (most files 
 ```
 Folder_name
 ├── 1_ParentCall
-│   └── data.call.gz
+│   └── data.lepmap3.gz
 ├── 2_Filtering
-│   └── data_f.call.gz
+│   └── data.filtered.lepmap3.gz
 ├── 3_SeparateChromosomes
 ├── 4_OrderMarkers
-│   ├── best.trim
-│   ├── iterations
 │   └── logs
+│       ├── logs
 │       ├── recombination
-│       ├── runs
 ├── 5_Trim
 │   └── logs
+│   └── plots
 ├── 6_OrderMarkers
-│   ├── iterations
 │   └── logs
+│       ├── logs
 │       ├── recombination
-│       └── runs
 ├── 7_Distances
 ├── 7_DistancesSexAverage
 │   └── logs
 ├── 7_Intervals
 │   └── logs
-├── LM3
+├── software
 ├── rules
 ├── scripts
 ```
