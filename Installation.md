@@ -13,7 +13,7 @@ Alternatively, you can manually download and unzip [the release](https://github.
 
 Then, you will need to create the pre-configured conda environment provided with the LepWrap repository: 
 ```bash
-conda env create -f conda_setup.yml
+conda env create -f conda_setup.yml -n lepwrap
 ```
 The new environment will be called `lepwrap` and can be activated with 
 ```bash
