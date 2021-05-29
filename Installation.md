@@ -13,11 +13,13 @@ Alternatively, you can manually download and unzip [the release](https://github.
 
 Then, you will need to create the pre-configured conda environment provided with the LepWrap repository: 
 ```bash
-conda env create -f conda_setup.yml -n lepwrap
+conda env create -f conda_setup.yml
 ```
-The new environment will be called `lepwrap` and can be activated with 
+> **tip**: use the parameter `-n somename` where `somename` is whatever you want to call your new environment.
+
+By default (without the `-n` flag), the new environment will be called `lepwrap` and can be activated with 
 ```bash
 conda activate lepwrap
 ```
-LepWrap comes with all the necessary scripts in the `scripts` folder, along with all the Lep-Map3 modules in the `LM3` folder, a Snakefile with the target `rule all`, a `rules` folder, and all of it is configured to work out of the box (rather, out of that folder)!
+LepWrap comes with all the necessary scripts in the `scripts/` folder, along with all the Lep-Map3/Lep-Anchor modules in the `software/` folder, a `rules/` folder controlling the workflow, and all of it is configured to work out of the box (rather, out of that folder)!
 
