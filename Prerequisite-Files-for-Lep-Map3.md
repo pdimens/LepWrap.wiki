@@ -1,6 +1,6 @@
 Start to finish, a lot happens between the Lep-Map3 modules. Before you can begin, you will need to have 2 things on hand:
 
-### 1. A VCF file of your data
+## 1. A VCF file of your data
 This variant call format file must be filtered to some degree. At minimum (and as a rule of thumb), remove missing data below a certain threshold and keep only biallelic snps, removing indels and multi-nucleotide polymorphisms.
 
 ## 2. A pedigree file
