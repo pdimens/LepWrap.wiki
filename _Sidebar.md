@@ -1,7 +1,7 @@
 ### [Home](https://github.com/pdimens/LepWrap/wiki)
 ### Getting started
 - [Installation](https://github.com/pdimens/LepWrap/wiki/Installation)
-#### Prerequisite Files
+- **Prerequisite Files**
 - [Prerequisite Files](https://github.com/pdimens/LepWrap/wiki/Prerequisite-Files)
 - [Configuration](https://github.com/pdimens/LepWrap/wiki/Configuration)
 - [Usage](https://github.com/pdimens/LepWrap/wiki/Usage)
