@@ -2,7 +2,7 @@
 ### Getting started
 - [Installation](https://github.com/pdimens/LepWrap/wiki/Installation)
 - **Prerequisite Files**
-  - [Lep-Map3](https://github.com/pdimens/LepWrap/wiki/Prerequisite-Files)
+  - [Lep-Map3](https://github.com/pdimens/LepWrap/wiki/Prerequisite-Files-for-Lep-Map3)
 - [Configuration](https://github.com/pdimens/LepWrap/wiki/Configuration)
 - [Usage](https://github.com/pdimens/LepWrap/wiki/Usage)
 ### LepMap3 Workflow
