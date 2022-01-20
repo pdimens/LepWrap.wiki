@@ -33,7 +33,7 @@ So long as the parents are designated `parent`, it doesn't matter what progeny a
 (... but like, not too wild)
 
 ### lepmap2anchor
-This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`. Note: LepWrap does not run [Lep-Anchor](https://sourceforge.net/p/lep-anchor/wiki/Home/).
+This is a simple bash script that concatenates the distance intervals files in `intervals` into a single file necessary to feed into the Lep-Anchor wrapper `lepanchor_wrapper.sh` (part of Lep-Anchor, not included). It should be run in the `intervals` folder and the only argument is the markers file that can be obtained from `extract_markers.sh`.
 
 ###  lepmap2allmaps
 This python3 script converts Lep-Map3 distances output into ALLMAPS format. Run it without arguments to see the usage text. Note: LepWrap does not run [ALLMAPS](https://github.com/tanghaibao/jcvi/wiki/ALLMAPS).
