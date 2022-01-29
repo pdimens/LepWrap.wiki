@@ -1,8 +1,8 @@
 ## Just run the wrapper 🐍 
 The provided Snakefiles and rules in `rules/` have everything required to run the pipeline. 
 
-- LepMap2: you will need to create a pedigree file and have your filtered VCF ready. 
-- LepAnchor: you will need a linkage map and a genome assembly
+- **LepMap3**: you will need to create a pedigree file and have your filtered VCF ready. 
+- **LepAnchor**: you will need a linkage map and a genome assembly
 
 To run the software, make sure you are in a `conda` environment with Snakemake installed (preferably the environment LepWrap provides with all the other dependencies), and it will be as simple as entering this command in the working directory:
 ```bash
