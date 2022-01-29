@@ -19,4 +19,7 @@ vcf: "mydata.vcf"
 ```
 There's a lot of text, and most of it is annotations (`#` denote comments in yaml). Since everything happens out of the working directory, you need only to specify a relative path to the files. Personally, I keep these two files in the working directory, so as to minimize the possibility of typos in path names, but to each their own. **If you want to symlink the files instead, you need to use `ln -sr`, not just `ln -s`**
 
-The remainder of the file reads similarly, so it shouldn't be too difficult to figure out what is what.
+The remainder of the file reads similarly, so it shouldn't be too difficult to figure out what is what. In the most recent version, you can name this config file whatever you want, just make sure to specify it as the second positional argument like so:
+```bash
+./LepWrap 15 haldane.nodistortion.yml
+```
