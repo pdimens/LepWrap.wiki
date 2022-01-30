@@ -6,7 +6,7 @@ The scripts listed below can be found in the `scripts/` directory and you may fi
 This simple script extracts contig and position information from the `data_f.call.gz` file generated from running the first steps of the pipeline (ParentCall2 and Filtering2) into the file `snps.txt`. The only argument is specifying the data file.  
 
 ### LGcutoff.sh
-This is a "hard filter" where you set a maximum number of allowed linkage groups and any markers assigned to a linkage group greater than that will be converted to a single (i.e. linkage group `0`). Useful right before the `JoinSingles2All` module.
+This is a "hard filter" where you set a maximum number of allowed linkage groups and any markers assigned to a linkage group greater than that will be converted to a single (i.e. linkage group `0`). In other words, if you expect 20 linkage groups for your species, you can set the cutoff to `20`, and any markers in linkage groups 21+ will be reassigned to `0`. Useful right before the `JoinSingles2All` module.
 
 ### refinemap.sh
 This is a loop that takes a given map from Lep-Map3 `SeparateChromosomes2` and iterates over a range of LOD scores to try to split out a specific linkage group that may be overclustered. It's fairly well annotated, so adjust it to your needs. Calls `MapSummary.r` at the end to generate a summary table.
