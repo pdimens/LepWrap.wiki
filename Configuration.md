@@ -11,7 +11,7 @@ Let's look at the first few lines of the file as an example:
 # change this to false if you want to skip Lep-Map3
 run_lepmap: true
 
-#---- ParentCall2 ----#
+    #---- ParentCall2 ----#
 # the filtered VCF file with your genotype likelihoods:
 vcf: "mydata.vcf"
 ```
