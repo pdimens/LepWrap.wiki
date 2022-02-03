@@ -45,7 +45,7 @@ Uses `LepWrapTrim.r` to trim the ordered maps. The script will install `dplyr` l
 Collates all the removed markers into a summary files `trim.summary` (counts per lg) and `trim.details` (which markers per lg).
 
 ### 10. reorder_markers
-Uses the trimmed linkage groups to reorder the markers. Uses the same configurations (#linkage groups, #iterations, distance method) as initial ordering.
+Uses the trimmed linkage groups to reorder the markers. Uses the same configurations (#linkage groups, #iterations) as initial ordering.
 
 ### 11. recombination_summary2
 Summarizes reordering the same way as in the initial ordering
