@@ -37,7 +37,7 @@ Order your markers into positions among your linkage groups based on the map you
 Runs an R script to provide some summary information on the recombination information into `recombinations.summary`
 
 ### 8. trim_edge_clusters
-Uses `LepWrapTrim.r` to trim the ordered maps. The script will install `dplyr` locally if it's not found on the system, and will examine the first and last *X*% of markers along a linkage group and remove marker clusters that are greater than *N*cM away from the next markers (both *X* and *N* need to be configured in the `config.yaml`, but 15 and 10 are reasonable values). It's a mechanism to identify and remove clusters of ambiguously ordered markers. A filtered map for each linkage group will be created, along with a file containing the names of the markers removed, and a pdf with a visualization of the mapping and which markers were removed. Here is an example of one of those plots:
+Uses `LepWrapTrim.r` to trim the ordered maps. The script will install `dplyr` locally if it's not found on the system, and will examine the first and last *X*% of markers along a linkage group and remove marker clusters that are greater than *N*%cM away from the next markers (both *X* and *N* need to be configured in the `config.yaml`, but 15 and 10 are reasonable values). It's a mechanism to identify and remove clusters of ambiguously ordered markers. A filtered map for each linkage group will be created, where the removed markers are commented out, along with a file containing the names of the markers removed, and a pdf with a visualization of the mapping and which markers were removed. Here is an example of one of those plots:
 
 ![trimming plot example](https://github.com/pdimens/LepWrap/blob/main/.misc/trim_example.png)
 
