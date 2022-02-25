@@ -1,4 +1,4 @@
-The scripts listed below can be found in the `scripts/` directory and you may find them to be useful. None of these scripts are used by `LepWrap`. 
+The scripts below aren't used by `LepWrap`, but you may find them useful. 
 
 ## Miscellaneous
 
