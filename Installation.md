@@ -3,23 +3,32 @@
 
 2. A [conda installation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/)
 
-## "Installing"
-Because it's a Snakemake workflow, there is no "true" installation of LepWrap, which can be be considered good or bad depending on one's preferences. To get LepWrap, simply clone the git repository and begin using it as the working directory for your project. That's it! 
+
+### The Easy Way™️ 
+Create an environment called `lepwrap` and install `LepWrap` into it in a single command.
+```bash
+conda create -n lepwrap -c bioconda lepwrap
+```
+Activate the environment with `conda activate lepwrap`
+
+### The Other Way
+#### Step 1: Cloning LepWrap
+Download a zip of this repository using the "Code" button on the top-right and unzip it on your machine or:
 ```bash
 git clone https://github.com/pdimens/LepWrap.git
-cd LepWrap
 ```
-Alternatively, you can manually download and unzip [the release](https://github.com/pdimens/LepWrap/archive/main.zip).
 
-Then, you will need to create the pre-configured conda environment provided with the LepWrap repository: 
+#### Step 2: Installing everything
+Assuming you have `anaconda` or `miniconda` installed:
 ```bash
+cd LepWrap
 conda env create -f conda_setup.yml
 ```
-> **tip**: use the parameter `-n somename` where `somename` is whatever you want to call your new environment.
-
-By default (without the `-n` flag), the new environment will be called `lepwrap` and can be activated with 
+This will create an environment called `lepwrap` that can be activated with:
 ```bash
 conda activate lepwrap
 ```
-LepWrap comes with all the necessary scripts in the `scripts/` folder, along with all the Lep-Map3/Lep-Anchor modules in the `software/` folder, a `rules/` folder controlling the workflow, and all of it is configured to work out of the box (rather, out of that folder)!
-
+Then, install all the software dependencies into the environment's path with 
+```bash
+.misc/install.sh
+```
