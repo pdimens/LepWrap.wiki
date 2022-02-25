@@ -2,6 +2,10 @@ In Snakemake, the most rational way to augment rules/runs is through a config fi
 
 ## The `config.yml` 📝 
 LepWrap provides an aggressively annotated `config.yml` for you to replace parameters in as necessary. There are just a handful of parameters to specify, with an explanation for each. In fact, most of the file is annotations/explanations. Only change the parameter values, **do not change the parameter names**. The snakefiles handle reading all these parameters in accordingly.
+
+## Generate a new config file
+If you call `LepWrap` and it doesn't detect the config file in your working directory, it will create one with that name using the defaults as seen in this repository. Easy peasy!
+
 Let's look at the first few lines of the file as an example:
 ```yaml
 # Configuration file for LepWrap
