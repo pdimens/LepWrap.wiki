@@ -19,5 +19,5 @@ There's a lot of text, and most of it is annotations (`#` denote comments in yam
 
 The remainder of the file reads similarly, so it shouldn't be too difficult to figure out what is what. In the most recent version, you can name this config file whatever you want, just make sure to specify it as the second positional argument like so:
 ```bash
-./LepWrap 15 haldane.nodistortion.yml
+LepWrap 15 haldane.nodistortion.yml
 ```
