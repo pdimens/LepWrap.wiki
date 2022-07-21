@@ -5,6 +5,7 @@
 
 
 ### The Easy Way™️ 
+#### RECOMMENDED
 Create an environment called `lepwrap` and install `LepWrap` into it in a single command.
 ```bash
 conda create -n lepwrap -c bioconda lepwrap
