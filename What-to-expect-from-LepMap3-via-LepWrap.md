@@ -5,10 +5,6 @@ Folder_name
 ├── config.yaml
 ├── filtered_data.vcf
 ├── pedigree_file.txt
-├── LepWrap
-├── software   # directory of the LepMap/LepAnchor modules
-├── rules      # directory of the rule files
-├── scripts    # directory of misc helpful scripts
 ```
 
 ## What you will have after
@@ -36,7 +32,4 @@ Folder_name
 │   └── logs
 ├── 7_Intervals
 │   └── logs
-├── software
-├── rules
-├── scripts
 ```
